@@ -1,0 +1,6 @@
+{
+  "name": "Rust Runner",
+  "description": "A 3D post-apocalyptic Sahara desert car racing game featuring a Mad Max-style armored interceptor, nitro boosts, jump ramps, scrapyard scenery, and procedural Web Audio effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
